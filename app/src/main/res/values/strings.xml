@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : CookMate
+ Fichier : strings.xml
+ Description : Textes centralisés de l'application CookMate
+ Responsable(s) :
+ - Haddad Hajar
+ - Ouchen Houda
+ - Drissi Abdellah
+ - El Azzouzi Fatima Ezzahra
+-->
+<resources>
+    <string name="app_name">CookMate</string>
+
+    <!-- Titres des écrans -->
+    <string name="title_main">CookMate - Recettes</string>
+    <string name="title_detail">Détails de la recette</string>
+    <string name="title_ajout">Nouvelle recette</string>
+    <string name="title_courses">Liste de courses</string>
+    <string name="title_planificateur">Planificateur de repas</string>
+
+    <!-- MainActivity -->
+    <string name="label_filtre_categorie">Catégorie :</string>
+    <string name="label_filtre_difficulte">Difficulté :</string>
+    <string name="diff_tous">Tous</string>
+    <string name="diff_facile">Facile</string>
+    <string name="diff_moyen">Moyen</string>
+    <string name="diff_difficile">Difficile</string>
+    <string name="btn_ajouter_recette">+ Ajouter une recette</string>
+
+    <!-- Options Menu -->
+    <string name="menu_ajouter">Ajouter une recette</string>
+    <string name="menu_courses">Liste de courses</string>
+    <string name="menu_planifier">Planifier un repas</string>
+
+    <!-- DetailRecetteActivity -->
+    <string name="label_categorie">Catégorie</string>
+    <string name="label_difficulte">Difficulté</string>
+    <string name="label_ingredients">Ingrédients (cochez ceux manquants) :</string>
+    <string name="label_etapes">Étapes de préparation :</string>
+    <string name="btn_vers_courses">Ajouter à la liste de courses</string>
+    <string name="btn_planifier_recette">Planifier cette recette</string>
+    <string name="msg_aucun_ingredient">Veuillez cocher au moins un ingrédient manquant.</string>
+
+    <!-- AjoutRecetteActivity -->
+    <string name="hint_nom_recette">Nom de la recette</string>
+    <string name="hint_ingredients">Ingrédients (séparés par des virgules)</string>
+    <string name="hint_etapes">Étapes de préparation</string>
+    <string name="btn_enregistrer">Enregistrer</string>
+    <string name="dialog_confirm_ajout_titre">Confirmation</string>
+    <string name="dialog_confirm_ajout_msg">Voulez-vous enregistrer cette nouvelle recette ?</string>
+    <string name="btn_oui">Oui</string>
+    <string name="btn_non">Non</string>
+    <string name="msg_champs_requis">Veuillez remplir tous les champs.</string>
+
+    <!-- ListeCoursesActivity -->
+    <string name="hint_nouvel_article">Ajouter un article (ex: Huile d\'olive)</string>
+    <string name="btn_ajouter_article">Ajouter</string>
+    <string name="popup_acheter">Marquer comme acheté</string>
+    <string name="popup_supprimer">Supprimer</string>
+    <string name="dialog_suppr_titre">Supprimer l\'article</string>
+    <string name="dialog_suppr_msg">Voulez-vous vraiment supprimer cet article ?</string>
+    <string name="label_achete">✓ (Acheté)</string>
+
+    <!-- PlanificateurActivity -->
+    <string name="label_choisir_recette">Recette à planifier :</string>
+    <string name="btn_choisir_date">Choisir la date</string>
+    <string name="btn_choisir_heure">Choisir l\'heure</string>
+    <string name="label_date_non_definie">Aucune date sélectionnée</string>
+    <string name="label_heure_non_definie">Aucune heure sélectionnée</string>
+    <string name="btn_valider_planning">Planifier le repas</string>
+    <string name="label_repas_prevus">Repas planifiés :</string>
+    <string name="msg_selection_date_heure">Veuillez choisir une date et une heure.</string>
+</resources>

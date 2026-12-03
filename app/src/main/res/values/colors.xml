@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : CookMate
+ Fichier : colors.xml
+ Description : Palette de couleurs centralisée de l'application
+ Responsable(s) :
+ - Haddad Hajar
+ - Ouchen Houda
+ - Drissi Abdellah
+ - El Azzouzi Fatima Ezzahra
+-->
+<resources>
+    <color name="colorPrimary">#E65100</color>
+    <color name="colorPrimaryDark">#BF360C</color>
+    <color name="colorAccent">#2E7D32</color>
+    <color name="colorBackground">#FFF8F2</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorTextPrimary">#212121</color>
+    <color name="colorTextSecondary">#616161</color>
+    <color name="colorBorder">#E0D4C8</color>
+    <color name="colorBadgeBg">#FFE0B2</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
