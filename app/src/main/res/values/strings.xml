@@ -37,10 +37,12 @@
     <string name="label_categorie">Catégorie</string>
     <string name="label_difficulte">Difficulté</string>
     <string name="label_ingredients">Ingrédients (cochez ceux manquants) :</string>
+    <string name="label_tout_cocher">Tout cocher / décocher</string>
     <string name="label_etapes">Étapes de préparation :</string>
     <string name="btn_vers_courses">Ajouter à la liste de courses</string>
     <string name="btn_planifier_recette">Planifier cette recette</string>
     <string name="msg_aucun_ingredient">Veuillez cocher au moins un ingrédient manquant.</string>
+    <string name="msg_rotation_restauree">Écran pivoté : sélections restaurées</string>
 
     <!-- AjoutRecetteActivity -->
     <string name="hint_nom_recette">Nom de la recette</string>
@@ -61,6 +63,7 @@
     <string name="dialog_suppr_titre">Supprimer l\'article</string>
     <string name="dialog_suppr_msg">Voulez-vous vraiment supprimer cet article ?</string>
     <string name="label_achete">✓ (Acheté)</string>
+    <string name="msg_ingredients_ajoutes">Ingrédients ajoutés à la liste de courses</string>
 
     <!-- PlanificateurActivity -->
     <string name="label_choisir_recette">Recette à planifier :</string>
@@ -71,4 +74,5 @@
     <string name="btn_valider_planning">Planifier le repas</string>
     <string name="label_repas_prevus">Repas planifiés :</string>
     <string name="msg_selection_date_heure">Veuillez choisir une date et une heure.</string>
+    <string name="msg_repas_planifie">Repas planifié avec succès !</string>
 </resources>

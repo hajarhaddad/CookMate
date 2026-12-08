@@ -18,5 +18,6 @@
         <item name="colorOnSecondary">@color/white</item>
         <item name="android:windowBackground">@color/colorBackground</item>
         <item name="android:statusBarColor">@color/colorPrimaryDark</item>
+        <item name="android:windowLightStatusBar">true</item>
     </style>
 </resources>
