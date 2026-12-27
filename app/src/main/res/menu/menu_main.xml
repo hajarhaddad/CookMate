@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : CookMate
+ Fichier : menu_main.xml
+ Description : Menu d'options de la barre d'outils principale
+ Responsable(s) :
+ - El Azzouzi Fatima Ezzahra
+ - Haddad Hajar
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_ajouter"
+        android:title="@string/menu_ajouter"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_courses"
+        android:title="@string/menu_courses"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_planifier"
+        android:title="@string/menu_planifier"
+        app:showAsAction="never" />
+</menu>
